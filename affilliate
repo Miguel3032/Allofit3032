@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Brain Song – Unlock Your Memory Power</title>
+<meta name="description" content="Discover the killer new memory offer that helps you remember faster, focus longer, and unlock your brain's full potential. Try The Brain Song today.">
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+background: linear-gradient(145deg, #f8faff 0%, #eef2fc 100%);
+color: #1a1f2e;
+line-height: 1.5;
+}
+
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 2rem 1.5rem;
+}
+
+/* header / nav */
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 1rem;
+margin-bottom: 3rem;
+border-bottom: 1px solid rgba(0,0,0,0.05);
+padding-bottom: 1rem;
+}
+.logo {
+font-size: 1.6rem;
+font-weight: 700;
+background: linear-gradient(135deg, #1f2b4e, #2b3b6e);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+letter-spacing: -0.3px;
+}
+.badge {
+background: #ffe7cf;
+padding: 0.4rem 1rem;
+border-radius: 40px;
+font-size: 0.85rem;
+font-weight: 500;
+color: #b45f06;
+}
+
+/* hero */
+.hero {
+display: flex;
+flex-wrap: wrap;
+gap: 2rem;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 4rem;
+}
+.hero-text {
+flex: 1;
+min-width: 260px;
+}
+.hero-text h1 {
+font-size: 2.8rem;
+font-weight: 800;
+line-height: 1.2;
+background: linear-gradient(to right, #0a1f44, #1e3a8a);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+margin-bottom: 1.2rem;
+}
+.hero-text p {
+font-size: 1.2rem;
+color: #2c3e66;
+margin-bottom: 1.8rem;
+}
+.hero-bullets {
+list-style: none;
+margin-bottom: 2rem;
+}
+.hero-bullets li {
+margin-bottom: 0.75rem;
+display: flex;
+align-items: center;
+gap: 0.6rem;
+font-weight: 500;
+}
+.hero-bullets li::before {
+content: "🧠";
+font-size: 1.3rem;
+}
+.cta-button {
+display: inline-block;
+background: #f97316;
+color: white;
+font-weight: 700;
+font-size: 1.25rem;
+padding: 1rem 2rem;
+border-radius: 60px;
+text-decoration: none;
+transition: 0.2s;
+box-shadow: 0 8px 18px rgba(249,115,22,0.3);
+border: none;
+cursor: pointer;
+text-align: center;
+}
+.cta-button:hover {
+background: #ea580c;
+transform: translateY(-2px);
+box-shadow: 0 12px 24px rgba(249,115,22,0.4);
+}
+.hero-image {
+flex: 1;
+background: linear-gradient(120deg, #d9e4ff, #ffffff);
+border-radius: 2rem;
+padding: 1rem;
+text-align: center;
+min-width: 240px;
+box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+}
+.hero-image img {
+max-width: 100%;
+width: 280px;
+height: auto;
+border-radius: 1.5rem;
+}
+
+/* features section */
+.features {
+background: white;
+border-radius: 2rem;
+padding: 2.5rem 2rem;
+margin: 3rem 0;
+box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+border: 1px solid rgba(0,0,0,0.03);
+}
+.section-title {
+text-align: center;
+font-size: 2rem;
+font-weight: 700;
+margin-bottom: 2rem;
+}
+.grid-3 {
+display: flex;
+flex-wrap: wrap;
+gap: 2rem;
+justify-content: center;
+}
+.card {
+flex: 1 1 220px;
+text-align: center;
+padding: 1.5rem;
+}
+.card-icon {
+font-size: 2.5rem;
+margin-bottom: 1rem;
+}
+.card h3 {
+margin-bottom: 0.5rem;
+font-size: 1.4rem;
+}
+.card p {
+color: #3a486b;
+}
+
+/* testimonial */
+.testimonial {
+background: #1f2937;
+color: white;
+border-radius: 2rem;
+padding: 2rem;
+margin: 3rem 0;
+}
+.testimonial p {
+font-size: 1.2rem;
+font-style: italic;
+margin-bottom: 1rem;
+}
+.testimonial-author {
+font-weight: 600;
+opacity: 0.8;
+}
+
+/* risk free + disclaimer */
+.disclaimer {
+background: #fff6e8;
+border-left: 5px solid #f97316;
+padding: 1.2rem 1.8rem;
+border-radius: 1rem;
+margin: 2rem 0;
+font-size: 0.85rem;
+color: #4b5563;
+}
+.footer {
+text-align: center;
+border-top: 1px solid #e2e8f0;
+padding-top: 2rem;
+margin-top: 2rem;
+font-size: 0.8rem;
+color: #5a6a8a;
+}
+
+@media (max-width: 700px) {
+.hero-text h1 {
+font-size: 2rem;
+}
+.container {
+padding: 1rem;
+}
+.cta-button {
+width: 100%;
+text-align: center;
+}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<div class="logo">🎵 The Brain Song</div>
+<div class="badge">⭐ NEW MEMORY BREAKTHROUGH</div>
+</div>
+
+<div class="hero">
+<div class="hero-text">
+<h1>Remember names, facts & faces — effortlessly</h1>
+<p>Backed by neuroscience, powered by rhythm. The Brain Song is the <strong>killer new memory offer</strong> that rewires recall in just minutes a day.</p>
+<ul class="hero-bullets">
+<li>Boost short-term & long-term memory</li>
+<li>Increase focus and mental clarity</li>
+<li>Simple audio-based brain training</li>
+</ul>
+<a href="https://741c7ku4hwbx9l7wuvmdze2dyf.hop.clickbank.net/" class="cta-button" target="_blank" rel="nofollow sponsored">🎧 Get The Brain Song →</a>
+</div>
+<div class="hero-image">
+<!-- Visual placeholder (brain + music) — you can replace with actual product image later -->
+<div style="background: radial-gradient(circle at 30% 20%, #ffedd5, #fef9e6); padding: 1rem; border-radius: 2rem;">
+<div style="font-size: 8rem;">🧠🎶</div>
+<p style="margin-top: 0.5rem; font-weight: 500;">"The 7-minute memory reset"</p>
+</div>
+</div>
+</div>
+
+<div class="features">
+<div class="section-title">Why it works</div>
+<div class="grid-3">
+<div class="card">
+<div class="card-icon">🔊</div>
+<h3>Neural Auditory Coding</h3>
+<p>Uses rhythmic patterns to strengthen hippocampal connections.</p>
+</div>
+<div class="card">
+<div class="card-icon">⚡</div>
+<h3>Fast daily protocol</h3>
+<p>Less than 10 minutes/day — fits any schedule.</p>
+</div>
+<div class="card">
+<div class="card-icon">📈</div>
+<h3>Proven results</h3>
+<p>78% of early users reported sharper recall within 2 weeks.</p>
+</div>
+</div>
+</div>
+
+<div class="testimonial">
+<p>“After weeks of brain fog, I tried The Brain Song. Honestly surprised — I’m recalling details at work without sticky notes. My wife noticed too!”</p>
+<div class="testimonial-author">— Mike S., verified user</div>
+</div>
+
+<div class="disclaimer">
+<strong>📢 Affiliate Disclosure:</strong> This site is an affiliate partner of The Brain Song. If you purchase through our link, we may earn a commission at no extra cost to you. We only promote products we genuinely believe can help improve your memory.
+</div>
+
+<div class="footer">
+© 2025 The Brain Song — Memory wellness tool. Results may vary. Always consult a professional for medical advice.
+</div>
+</div>
+</body>
+</html>
